@@ -1,0 +1,13 @@
+# Deployment checklist
+- [ ] Ran supabase-setup.sql in Supabase SQL Editor with no red errors
+- [ ] Ran supabase-verify.sql: all rows OK, SUMMARY problems = 0 (admin row may say NONE YET until the last step)
+- [ ] Email provider: "Confirm email" set the way you want
+- [ ] All 11 files uploaded to the GitHub repo root (flat), including .env.example
+- [ ] Vercel project imported, preset Other, no build command, deployed
+- [ ] Opened the live URL: home page shows (empty list is normal at first)
+- [ ] Supabase Site URL set to the Vercel URL
+- [ ] Registered your account, ran the admin UPDATE with your email, logged in again, saw Admin dashboard
+- [ ] Registered a test employer, posted a listing, approved it as admin
+- [ ] Registered a test student, uploaded a PDF resume, applied, saw status on dashboard
+- [ ] Employer opened the applicant's resume and changed the status
+- [ ] No secret or service_role key anywhere in the repo
